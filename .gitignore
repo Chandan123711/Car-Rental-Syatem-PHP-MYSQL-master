@@ -1,0 +1,11 @@
+/.gitattributes
+/account.php
+/admin
+/book_car.php
+/includes
+/message_admin.php
+/pay.php
+/signup.php
+/status.php
+/success.php
+/wait.php
